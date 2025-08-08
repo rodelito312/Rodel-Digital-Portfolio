@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rodelito Obinque R. - Portfolio</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Portfolio<span>.</span></a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Video Background -->
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="background-video.mp4" type="video/mp4">
+                <!-- Add additional video formats for better browser support -->
+                <source src="background-video.webm" type="video/webm">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting" data-aos="fade-up">Hello, I'm</p>
+                <h1 class="hero-name" data-aos="fade-up" data-aos-delay="100">Rodelito Obinque</h1>
+                <p class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                    I'm a <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+                </p>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+                    I thrive on challenges and adapt quickly to any technology stack or project requirement. 
+                    Whether it's building from scratch or solving complex problems, I embrace every opportunity to learn and deliver exceptional results.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#portfolio" class="btn btn-secondary">My Works</a>
+                </div>
+                <div class="hero-socials" data-aos="fade-up" data-aos-delay="500">
+                    <a href="https://github.com/rodelito312" class="social-icon" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rodelito-obinque-a71361238/" class="social-icon" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61577789055890" class="social-icon" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@sumiarcade" class="social-icon" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/sumiarcade/" class="social-icon" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.upwork.com/freelancers/~01cb6ba41ec23fe26b" class="social-icon" target="_blank" title="Upwork"><i class="fas fa-briefcase"></i></a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+                <img src="pic2.jpg" alt="Rodelito Obinque">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>About Me</h2>
+                <p>Get to know me better</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="pic1.jpg" alt="About Me">
+                </div>
+                
+                <div class="about-text" data-aos="fade-left">
+                    <h3>I'm a Versatile Problem Solver & Developer</h3>
+                    <p>
+                        I'm a quick learner who believes no challenge is too big and no detail is too small. 
+                        My approach is simple: understand the problem, research the best solutions, and deliver 
+                        results that exceed expectations. From frontend to backend, from simple websites to complex 
+                        applications, I adapt and excel in any environment.
+                    </p>
+                    
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">Rodelito Obinque</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">obinque_rodelito@yahoo.com.ph</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Phone:</span>
+                            <span class="info-value">09508197099</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">Labangon, Cebu City, Philippines</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-tabs">
+                        <div class="tab-buttons">
+                            <button class="tab-btn active" data-tab="skills">Skills</button>
+                            <button class="tab-btn" data-tab="languages">Languages</button>
+                            <button class="tab-btn" data-tab="education">Education</button>
+                        </div>
+                        
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="skills">
+                                <div class="skills-list">
+                                    <div class="skill-item">
+                                        <div class="skill-info">
+                                            <span>HTML/CSS</span>
+                                            <span>78%</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 78%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-item">
+                                        <div class="skill-info">
+                                            <span>JavaScript</span>
+                                            <span>74%</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 74%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-item">
+                                        <div class="skill-info">
+                                            <span>C#</span>
+                                            <span>72%</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 72%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-item">
+                                        <div class="skill-info">
+                                            <span>C Programming</span>
+                                            <span>68%</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 68%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="skill-item">
+                                        <div class="skill-info">
+                                            <span>C++</span>
+                                            <span>66%</span>
+                                        </div>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" style="width: 66%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-pane" id="languages">
+                                <div class="language-list">
+                                    <div class="language-item">
+                                        <span class="language-name">English:</span>
+                                        <span class="language-level">Fluent</span>
+                                    </div>
+                                    <div class="language-item">
+                                        <span class="language-name">Philippine Sign Language:</span>
+                                        <span class="language-level">Native/Bilingual</span>
+                                    </div>
+                                    <div class="language-item">
+                                        <span class="language-name">Tagalog:</span>
+                                        <span class="language-level">Conversational</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-pane" id="education">
+                                <div class="education-list">
+                                    <div class="education-item">
+                                        <div class="education-period">2021 - 2024</div>
+                                        <h5>Bachelor of Computer Science (BCompSc)</h5>
+                                        <p class="education-school">Cebu Institute of Technology - University</p>
+                                        <p class="education-field">Computer Engineering</p>
+                                    </div>
+                                    <div class="education-item">
+                                        <div class="education-period">2018 - 2020</div>
+                                        <h5>Senior High School - STEM</h5>
+                                        <p class="education-school">De La Salle ASMC</p>
+                                    </div>
+                                    <div class="education-item">
+                                        <div class="education-period">2006 - 2017</div>
+                                        <h5>Grade School - High School</h5>
+                                        <p class="education-school">De La Salle ASMC</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="resume.pdf" class="btn btn-primary" download>
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Services</h2>
+                <p>What I can do for you</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive and dynamic websites using modern technologies and best practices.</p>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Creating designs that work seamlessly across all devices and screen sizes.</p>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Game Development</h3>
+                    <p>Creating engaging games using Unity, C#, and other game engines with immersive gameplay mechanics.</p>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO Optimization</h3>
+                    <p>Optimizing websites for search engines to improve visibility and ranking.</p>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Performance</h3>
+                    <p>Ensuring fast loading times and smooth performance for better user experience.</p>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security</h3>
+                    <p>Implementing security best practices to protect your website and user data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Portfolio</h2>
+                <p>Check out my recent works</p>
+            </div>
+            
+            <div class="portfolio-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="app">Web App</button>
+                <button class="filter-btn" data-filter="other">Other Projects</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="app" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="homewildhunt.png" alt="HomeWildHunt">
+                        <div class="portfolio-overlay">
+                            <h4>HomeWildHunt</h4>
+                            <p>Property Rental Platform</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" target="_blank" title="Live Demo Coming Soon"><i class="fas fa-link"></i></a>
+                                <a href="https://github.com/rodelito312/HomeWild-Hunt" class="portfolio-link" target="_blank" title="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="other" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-image">
+                        <img src="pic3.png" alt="Kivy POS System">
+                        <div class="portfolio-overlay">
+                            <h4>Kivy POS System</h4>
+                            <p>Supermarket Cart & Counter POS</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link" target="_blank" title="Live Demo Coming Soon"><i class="fas fa-link"></i></a>
+                                <a href="https://github.com/rodelito312/Kivy-POS" class="portfolio-link" target="_blank" title="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Contact Me</h2>
+                <p>Let's work together</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Get in Touch</h3>
+                    <p>Feel free to reach out to me for any inquiries or collaboration opportunities.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Labangon, Cebu City, Philippines</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>obinque_rodelito@yahoo.com.ph</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>09508197099</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-socials">
+                        <a href="https://github.com/rodelito312" class="social-icon" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61577789055890" class="social-icon" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.tiktok.com/@sumiarcade" class="social-icon" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/in/rodelito-obinque-a71361238/" class="social-icon" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/sumiarcade/" class="social-icon" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.upwork.com/freelancers/~01cb6ba41ec23fe26b" class="social-icon" target="_blank" title="Upwork"><i class="fas fa-briefcase"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form" data-aos="fade-left">
+                    <form action="https://formsubmit.co/obinquerodelito661984@gmail.com" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Rodelito Obinque .</p>
+            <p>Designed & Developed <i class="fas fa-heart"></i> by Rodelito Obinque</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <a href="#home" class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
